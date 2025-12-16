@@ -1,0 +1,5 @@
+{
+  "name": "據點事件登記表",
+  "description": "A facility management tool allowing users to upload floor plans, place incident markers (leaks, pests, equipment), and generate AI-powered maintenance reports.",
+  "requestFramePermissions": []
+}
